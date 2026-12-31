@@ -6,8 +6,8 @@
  * with one extra model.
  */
 
-import { getModels } from "@mariozechner/pi-ai";
-import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
+import { getModels } from "@earendil-works/pi-ai/compat";
+import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 
 const RAPTOR_ID = "oswe-vscode-prime";
 const RAPTOR_NAME = "Raptor mini";

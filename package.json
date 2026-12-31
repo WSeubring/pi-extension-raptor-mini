@@ -1,6 +1,6 @@
 {
   "name": "pi-extension-raptor-mini",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "pi extension that adds GitHub Copilot's Raptor Mini (oswe-vscode-prime) model to pi's github-copilot provider.",
   "type": "module",
   "keywords": [
@@ -33,8 +33,8 @@
     "node": ">=20.0.0"
   },
   "peerDependencies": {
-    "@mariozechner/pi-ai": "*",
-    "@mariozechner/pi-coding-agent": "*"
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
   },
   "publishConfig": {
     "access": "public"
