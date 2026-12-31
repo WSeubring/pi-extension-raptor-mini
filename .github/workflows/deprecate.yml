@@ -1,0 +1,28 @@
+name: Deprecate
+
+on:
+  workflow_dispatch:
+    inputs:
+      message:
+        description: Deprecation message shown by npm
+        required: true
+
+permissions:
+  id-token: write # OIDC for npm trusted publishing
+  contents: read
+
+jobs:
+  deprecate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+
+      - name: Deprecate all versions on npm
+        env:
+          MESSAGE: ${{ inputs.message }}
+        run: npx -y npm@latest deprecate "$(node -p 'require("./package.json").name')@*" "$MESSAGE"

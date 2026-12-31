@@ -1,5 +1,7 @@
 # pi-extension-raptor-mini
 
+> **Deprecated:** this extension is no longer needed. Raptor mini (`oswe-vscode-prime`) is no longer served by GitHub's Copilot API, and pi's [model catalog](https://github.com/earendil-works/pi) covers the Copilot models that remain. Remove it with `pi uninstall pi-extension-raptor-mini`.
+
 [![npm version](https://img.shields.io/npm/v/pi-extension-raptor-mini.svg)](https://www.npmjs.com/package/pi-extension-raptor-mini)
 [![npm downloads](https://img.shields.io/npm/dm/pi-extension-raptor-mini.svg)](https://www.npmjs.com/package/pi-extension-raptor-mini)
 [![license](https://img.shields.io/npm/l/pi-extension-raptor-mini.svg)](./LICENSE)
